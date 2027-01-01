@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - A simple task management application">
+    <title>TaskFlow | Manage Your Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>TaskFlow<span>.</span></h1>
+            <p>Organize your work. Get things done.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="task-section">
+            <div class="section-heading">
+                <h2>My Tasks</h2>
+                <p>Keep track of what matters.</p>
+            </div>
+
+            <form id="taskForm" class="task-form">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    aria-label="Enter a new task"
+                    required
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <ul id="list" class="task-list">
+</ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2027 TaskFlow. Stay productive.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
